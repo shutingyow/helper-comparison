@@ -12,6 +12,11 @@ Manage and rank domestic helper applications from [HelperPlace](https://www.help
 - **Dashboard** — Inbox, daily summary, excluded list, candidate detail, preferences
 - **WhatsApp** — Click-to-chat links with message templates (you send manually)
 
+<img width="1080" height="779" alt="Screenshot 2026-12-02 at 2 19 46 PM" src="https://github.com/user-attachments/assets/571c5447-dfa7-4707-8f79-99f8d0ca5f94" />
+<img width="1076" height="775" alt="Screenshot 2026-12-02 at 2 20 25 PM" src="https://github.com/user-attachments/assets/4a7f0ebf-3674-4241-91be-942ad200d0f6" />
+<img width="33" height="30" alt="Screenshot 2026-12-02 at 2 20 30 PM" src="https://github.com/user-attachments/assets/080ab308-dd33-47c9-a3a6-d9d3c22a64b5" />
+<img width="1078" height="773" alt="Screenshot 2026-12-02 at 2 20 38 PM" src="https://github.com/user-attachments/assets/855416b0-18ce-4496-9d53-1e2ec303e390" />
+
 ## Setup
 
 ### 1. Install dependencies
